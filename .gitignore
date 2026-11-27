@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Model weights and checkpoints
+*.pt
+*.pth
+*.t7
+
+# Generated output
+runs/
+outputs/
+*.mp4
+*.avi
+*.gif
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
